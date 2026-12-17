@@ -1,5 +1,7 @@
 # Palma
 
+**Python · WebSocket · PWA · Java (Android) · Cloudflare Workers**
+
 Controle o PC pelo celular, sem sair da cama. Mouse, teclado, volume, música, a tela do computador em tempo real, arquivos e energia, tudo pelo iPhone ou Android, na rede de casa.
 
 ![Palma](imagens/capa.jpg)
